@@ -51,7 +51,7 @@ Recreé interfaces reales (PayPal, GONG, GNS3) para entrenar el ojo: HTML semán
 ### 🔨 En marcha
 Proyectos personales que estoy construyendo ahora:
 * 👗 **WOW Wardrobe:** armario compartido con mis amigas para prestarnos vestidos y complementos, con avatares para probar looks. *Primera versión: enero de 2027.*
-* 🧭 **MAVIA:** mi agenda académica y personal: notas y medias automáticas, asistencia, simulacros de examen, calendario y planificación profesional. Será mi proyecto final de FP.
+* 🧭 **MAVIA:** mi agenda académica y personal: hábitos y tiempo, notas y medias automáticas, asistencia, simulacros de examen, calendario y planificación profesional.
 * 🏘️ **App de la urbanización:** noticias, actas y reservas de pistas y zonas comunes por vivienda, junto con mi hermano.
 * 💍 **Web de boda:** hacer más dinámica e interactiva la web de boda de unos amigos.
 * 🤖 **Agente de estudios:** un asistente con IA que me ayude a organizar y repasar el temario.
@@ -59,7 +59,6 @@ Proyectos personales que estoy construyendo ahora:
 ### 💭 Ideas en mi cuaderno
 Proyectos que estoy diseñando y que iré construyendo poco a poco:
 * 🌊 **BlauHub:** unir biodiversidad marina y deportes náuticos del Mediterráneo.
-* 📔 **Cyra Architect:** un asistente para gestionar hábitos y tiempo.
 * 🎫 **Al teu aire:** descubrir la agenda cultural de tu ciudad.
 * 🎨 **Nömada Shop:** tienda online de diseño y decoración.
 * 🥗 **Bonhomia:** un coworking pensado para la nutrición y el bienestar.
