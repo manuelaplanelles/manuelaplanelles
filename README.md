@@ -37,7 +37,6 @@ Una app de escritorio para gestionar estudiantes con MariaDB, lectura y escritur
 
 `JavaFX` `JDBC` `Gson` `APIs REST`
 
-
 #### 🎼 [Gestor de compositores](https://github.com/manuelaplanelles/gestor-compositores-spring)
 Mi primera aplicación web completa con **Spring Boot**. Gestiona compositores y obras: formularios validados, búsquedas, fotos y avisos por email a suscriptores. Aprendí a separar capas, a controlar errores con páginas propias y a sacar las contraseñas del código.
 
@@ -56,7 +55,6 @@ Proyectos que estoy diseñando y que iré construyendo poco a poco:
 * 🎫 **Al teu aire:** descubrir la agenda cultural de tu ciudad.
 * 🎨 **Nömada Shop:** tienda online de diseño y decoración.
 * 🥗 **Bonhomia:** un coworking pensado para la nutrición y el bienestar.
-* 🎓 **Scotty App:** herramientas para aprender de otra manera.
 
 
 ### 🧰 Con qué trabajo
@@ -68,7 +66,9 @@ Proyectos que estoy diseñando y que iré construyendo poco a poco:
 <p align="center">
   <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" />
-  <img src="https://img.shields.io/badge/JUnit-pruebas-25A162?style=flat-square" />
+  <img src="https://img.shields.io/badge/JavaFX-escritorio-E76F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/JUnit%205-pruebas-25A162?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mockito-mocks-78A641?style=flat-square" />
   <img src="https://img.shields.io/badge/PlantUML-diagramas-1E90FF?style=flat-square" />
   <img src="https://img.shields.io/badge/Trello-Kanban-0052CC?style=flat-square&logo=trello&logoColor=white" />
 </p>
@@ -76,7 +76,7 @@ Proyectos que estoy diseñando y que iré construyendo poco a poco:
 
 ### 🧗 Lo que estoy reforzando
 Lo que más se usa en los equipos de desarrollo y quiero dominar:
-* 🔌 **APIs REST** con Spring Boot.
+* 🔌 **Crear APIs REST** con Spring Boot (consumirlas ya lo he hecho).
 * 🗄️ **Bases de datos con Spring** (JPA) en lugar de ficheros.
 * ✅ **Más pruebas automáticas** en cada proyecto.
 * 🐍 **Python**, para automatizar y trabajar con datos.
@@ -87,7 +87,7 @@ Lo que más se usa en los equipos de desarrollo y quiero dominar:
 * ✏️ Antes de programar, dibujo: diagramas de clases y modelos de datos.
 * 🗂️ Si los datos no fluyen, el producto no funciona.
 * 📋 Organizo las tareas en tablero Kanban y documento lo que hago.
-* 🤝 Trabajo en proyectos en pareja: repartimos tareas y unimos el código con Git.
+* 🤝 Trabajo en equipo: en Scotty App éramos tres; repartimos tareas, entregamos por hitos y unimos el código con Git.
 * 🎧 Años resolviendo incidencias me enseñaron a escuchar al usuario, explicar con claridad y no rendirme con un error.
 * 🌿 Fuera de la pantalla: deporte al aire libre y voluntariado.
 
