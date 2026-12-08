@@ -48,18 +48,15 @@ Recreé interfaces reales (PayPal, GONG, GNS3) para entrenar el ojo: HTML semán
 `HTML5` `CSS3` `Flexbox`
 
 
-### 📌 Próximos proyectos
-Proyectos personales que ya he decidido construir:
-* 👗 **WOW Wardrobe:** armario compartido con mis amigas para prestarnos vestidos y complementos, con avatares para probar looks.
+### 🗺️ Próximos proyectos
+Lo que voy a construir y las ideas que tengo en el cuaderno:
+* 🌊 **BlauHub:** unir biodiversidad marina y deportes náuticos del Mediterráneo.
 * 🧭 **MAVIA:** mi agenda académica y personal: hábitos y tiempo, notas y medias automáticas, asistencia, simulacros de examen, calendario y planificación profesional. Con **Cyra**, su asistente con IA, que organiza y resume el temario, propone repasos y avisa si una media baja.
 * 🏘️ **App de la urbanización:** noticias, actas y reservas de pistas y zonas comunes por vivienda, junto con mi hermano.
-* 💍 **Web de boda:** hacer más dinámica e interactiva la web de boda de unos amigos.
-
-### 💭 Ideas en mi cuaderno
-Proyectos que estoy diseñando y que iré construyendo poco a poco:
-* 🌊 **BlauHub:** unir biodiversidad marina y deportes náuticos del Mediterráneo.
 * 🎫 **Al teu aire:** descubrir la agenda cultural de tu ciudad.
+* 👗 **WOW Wardrobe:** armario compartido con mis amigas para prestarnos vestidos y complementos, con avatares para probar looks.
 * 🎨 **Nömada Shop:** tienda online de diseño y decoración.
+* 💍 **Web de boda:** hacer más dinámica e interactiva la web de boda de unos amigos.
 * 🥗 **Bonhomia:** un coworking pensado para la nutrición y el bienestar.
 
 
