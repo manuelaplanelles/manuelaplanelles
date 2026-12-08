@@ -17,6 +17,27 @@ Volví a estudiar para hacer algo que deje huella. Me interesa entender **cómo 
 
 ### 🛠️ Lo que he construido
 
+#### 🚀 [Scotty App](https://github.com/Scotty-App) · proyecto en equipo
+Plataforma gamificada para aprender programación, creada en equipo de tres. Me encargué del [panel de administración](https://github.com/Scotty-App/Scotty-App-Backend) en JavaFX conectado a MariaDB, de la [base de datos](https://github.com/Scotty-App/Scotty-App-Database) y de la [documentación](https://github.com/Scotty-App/Scotty-App-Docs) del proyecto. Aprendí a repartir tareas, a coordinar el código con Git y a entregar por hitos.
+
+`Java` `JavaFX` `MariaDB` `SQL` `Git`
+
+#### ✅ [Pruebas unitarias en Java](https://github.com/manuelaplanelles/EntornosDesarrollo1DAW)
+Cinco proyectos con más de 90 pruebas: parametrizadas, suites, *mocks* con Mockito y medición de cobertura (hasta un 97 %). En uno de ellos, las pruebas me ayudaron a encontrar y corregir un bug real.
+
+`JUnit 5` `Mockito` `Maven`
+
+#### 🗄️ [Bases de datos en SQL Server](https://github.com/manuelaplanelles/BaseDeDatos1DAW)
+Un campamento de verano con triggers que automatizan sus reglas y procedimientos que generan informes, y una base de datos para coordinar ayuda humanitaria en catástrofes.
+
+`SQL Server` `T-SQL` `Modelo E/R`
+
+#### ☕ [JavaFX, ficheros y APIs](https://github.com/manuelaplanelles/JavaFX)
+Una app de escritorio para gestionar estudiantes con MariaDB, lectura y escritura de ficheros, y consumo de APIs públicas con JSON.
+
+`JavaFX` `JDBC` `Gson` `APIs REST`
+
+
 #### 🎼 [Gestor de compositores](https://github.com/manuelaplanelles/gestor-compositores-spring)
 Mi primera aplicación web completa con **Spring Boot**. Gestiona compositores y obras: formularios validados, búsquedas, fotos y avisos por email a suscriptores. Aprendí a separar capas, a controlar errores con páginas propias y a sacar las contraseñas del código.
 
